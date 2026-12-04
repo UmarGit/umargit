@@ -18,7 +18,7 @@
 
 ## Quote of the day
 
-### <blockquote>&ldquo;He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all.&rdquo; &mdash; <footer>Miguel de Cervantes</footer></blockquote>
+### <blockquote>&ldquo;Always be a first rate version of yourself and not a second rate version of someone else.&rdquo; &mdash; <footer>Judy Garland</footer></blockquote>
 
 ---
 
@@ -39,4 +39,4 @@
 
 ![Updating the Readme every day](https://github.com/UmarGit/umargit/workflows/Update%20the%20Readme%20every%20day/badge.svg)
 
-`Last Updated: 12/3/2026, 11:50:25 PM`
+`Last Updated: 12/4/2026, 12:59:47 PM`

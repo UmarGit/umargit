@@ -18,7 +18,7 @@
 
 ## Quote of the day
 
-### <blockquote>&ldquo;Those who have subdued their ego understand that it doesn&#039;t degrade you when others treat you poorly; it degrades them.&rdquo; &mdash; <footer>Ryan Holiday</footer></blockquote>
+### <blockquote>&ldquo;Get busy living, or get busy dying.&rdquo; &mdash; <footer>Stephen King</footer></blockquote>
 
 ---
 
@@ -39,4 +39,4 @@
 
 ![Updating the Readme every day](https://github.com/UmarGit/umargit/workflows/Update%20the%20Readme%20every%20day/badge.svg)
 
-`Last Updated: 12/7/2026, 6:19:41 AM`
+`Last Updated: 12/8/2026, 9:53:35 AM`

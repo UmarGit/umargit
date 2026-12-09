@@ -18,7 +18,7 @@
 
 ## Quote of the day
 
-### <blockquote>&ldquo;Get busy living, or get busy dying.&rdquo; &mdash; <footer>Stephen King</footer></blockquote>
+### <blockquote>&ldquo;It&#039;s not how much money you make, it&#039;s how much money you keep.&rdquo; &mdash; <footer>Robert Kiyosaki</footer></blockquote>
 
 ---
 
@@ -39,4 +39,4 @@
 
 ![Updating the Readme every day](https://github.com/UmarGit/umargit/workflows/Update%20the%20Readme%20every%20day/badge.svg)
 
-`Last Updated: 12/8/2026, 9:53:35 AM`
+`Last Updated: 12/9/2026, 9:45:42 AM`

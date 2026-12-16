@@ -18,7 +18,7 @@
 
 ## Quote of the day
 
-### <blockquote>&ldquo;When uncomfortable, my instinct is not to avoid the discomfort but to become at peace with it.&rdquo; &mdash; <footer>Josh Waitzkin</footer></blockquote>
+### <blockquote>&ldquo;The attempt to escape from pain, is what creates more pain.&rdquo; &mdash; <footer>Gabor Mate</footer></blockquote>
 
 ---
 
@@ -39,4 +39,4 @@
 
 ![Updating the Readme every day](https://github.com/UmarGit/umargit/workflows/Update%20the%20Readme%20every%20day/badge.svg)
 
-`Last Updated: 12/15/2026, 6:24:14 PM`
+`Last Updated: 12/16/2026, 11:00:57 AM`

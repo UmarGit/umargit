@@ -18,7 +18,7 @@
 
 ## Quote of the day
 
-### <blockquote>&ldquo;Life begins at the end of our comfort zone.&rdquo; &mdash; <footer>Neale Donald Walsch</footer></blockquote>
+### <blockquote>&ldquo;Live in the sunshine, swim the sea, drink the wild air.&rdquo; &mdash; <footer>Ralph Waldo Emerson</footer></blockquote>
 
 ---
 
@@ -39,4 +39,4 @@
 
 ![Updating the Readme every day](https://github.com/UmarGit/umargit/workflows/Update%20the%20Readme%20every%20day/badge.svg)
 
-`Last Updated: 12/24/2026, 4:56:23 AM`
+`Last Updated: 12/25/2026, 4:42:56 AM`

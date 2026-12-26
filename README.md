@@ -18,7 +18,7 @@
 
 ## Quote of the day
 
-### <blockquote>&ldquo;Live in the sunshine, swim the sea, drink the wild air.&rdquo; &mdash; <footer>Ralph Waldo Emerson</footer></blockquote>
+### <blockquote>&ldquo;The more we have the less we own.&rdquo; &mdash; <footer>Meister Eckhart</footer></blockquote>
 
 ---
 
@@ -39,4 +39,4 @@
 
 ![Updating the Readme every day](https://github.com/UmarGit/umargit/workflows/Update%20the%20Readme%20every%20day/badge.svg)
 
-`Last Updated: 12/25/2026, 4:42:56 AM`
+`Last Updated: 12/26/2026, 4:40:07 AM`
